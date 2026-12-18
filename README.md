@@ -1,20 +1,63 @@
-<h1 align="center">Hi 👋, I'm MURTAZA</h1>
-<h3 align="center">A passionate computer enthusiast from Pakistan.</h3>
+# Muhammad Murtaza Baber Bajwa
 
-- 🔭 I’m currently working on **machinelearning and automation**
+**Computer Science student · Bioinformatics research intern · Full-stack & e-commerce developer**
+Lahore, Pakistan
 
-- 🌱 I’m currently learning **ML, NL, transformers, CS degree**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mmbajwa2626-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/mmbajwa2626)
+[![X](https://img.shields.io/badge/X-@murtazabbajwa-000000?style=flat&logo=x&logoColor=white)](https://twitter.com/murtazabbajwa)
 
-- 👯 I’m looking to collaborate on **cyber security and learn.**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/murtazabbajwa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="murtazabbajwa" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/www.linkedin.com/in/mmbajwa2626" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/mmbajwa2626" height="30" width="40" /></a>
-<a href="https://instagram.com/_themurtazababer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_themurtazababer" height="30" width="40" /></a>
-</p>
+## About
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+I'm a final-year Computer Science student at the University of Central Punjab (graduating 2026). I work at the intersection of software engineering and applied AI: building web products for clients, and developing computational tools for biological research.
 
+## What I'm doing now
 
+- 🧬 **Research Intern, BIRL** (Biomedical Informatics Research Laboratory): bioinformatics tooling and proteomics analysis
+- 🎓 **Final-year project:** IntelliPrep AI, an AI-powered academic preparation platform
+- 🏢 **Founder, Scaldrix:** my own software and technology company
+- 🛒 **Freelance:** WordPress and WooCommerce builds for international clients
+
+## Tech stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat&logo=woocommerce&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+
+**Also:** C++, C#, MATLAB, HTML/CSS
+
+## Focus areas
+
+| Area | What I do |
+|---|---|
+| **Full-stack development** | MERN applications, REST APIs, responsive front ends |
+| **E-commerce** | WooCommerce and Shopify stores, payment and checkout setup, performance and SEO |
+| **Applied AI** | LLM-powered products, automation, machine learning workflows |
+| **Bioinformatics** | Data analysis and tooling for proteomics research |
+
+## Featured work
+
+- **IntelliPrep AI:** AI academic preparation platform (final-year project)
+- **Scaldrix:** company website and software services
+- **SPECTRUM:** MATLAB proteomics toolbox, development and debugging at BIRL
+
+*Pin your best 4 to 6 repositories above to showcase them here.*
+
+## Let's connect
+
+Open to internships, collaborations, and freelance projects in web development, e-commerce, and AI.
+
+📫 [LinkedIn](https://linkedin.com/in/mmbajwa2626) · [X / Twitter](https://twitter.com/murtazabbajwa)
+
+---
+
+<sub>Currently learning: machine learning, transformers, and cyber security.</sub>
